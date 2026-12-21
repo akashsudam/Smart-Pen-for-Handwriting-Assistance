@@ -1,0 +1,26 @@
+# ESP32-WROOM-32 – MPU6500 Pin Configuration
+
+## Communication Interface
+The MPU6500 communicates with the ESP32 through the I2C protocol.
+
+| MPU6500 | ESP32-WROOM-32 |
+|---|---|
+| VCC | 3V3 |
+| GND | GND |
+| SDA | GPIO21 |
+| SCL | GPIO22 |
+| INT | GPIO27 (optional) |
+| CS | 3V3 (I2C mode) |
+| AD0 | GND (address 0x68) |
+
+## Communication Details
+- Protocol: I2C
+- SDA: GPIO21
+- SCL: GPIO22
+- Sensor address: 0x68
+- Operating logic voltage: 3.3V
+
+## Notes
+- GPIO27 is an optional interrupt connection.
+- CS must be HIGH for I2C operation.
+- AD0 selects the I2C address.
